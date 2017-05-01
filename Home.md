@@ -18,3 +18,26 @@ stack exec site watch
 If you do not have the correct version of the Glasgow Haskell Compiler installed, the command `stack setup` will install it into a project-specific directory.
 
 If you make changes or add any event files, the site will be automatically rebuilt and your local webserver will serve an updated version of it.  However, if you change the website logic in `site.hs`, you must stop the site watch and re-run the `stack build` and `stack exec site watch` commands.
+
+# Basic editing/updating
+
+This section describes the process for making basic edits/updates to the website.  All of the edits performed below could be performed on a local git checkout (see above) or through the GitHub web UI:
+
+## Creating an event
+
+To create an event, create a new Markdown file in the directory `events/<quarter>/`, where quarter is the current quarter (e.g. fa16, wi17, sp17).  The description of the event should be written in this markdown file in plain text.  A special header block should be added at the top of the file with the following contents:
+```yaml
+---
+title: "Title Of The Event"
+start: YYYY-MM-DD HH:MM:SS
+end: YYYY-MM-DD HH:MM:SS
+location: "Location Of The Event"
+future: true
+---
+```
+
+## Marking an event as no-longer-future
+
+If an event has already occurred but is still appearing on the front page of the site under upcoming events, the event file needs to be updated to show that this event is no longer in the future. The way to do this is to find the Markdown file with the source of the event (in general if the event web page is `events/<quarter>/<name>.html`, then the source file name is `events/<quarter>/<name>.md`) and remove the `future: true` line from the specially-formatted header block at the top of the file.
+
+## TODO: Add easy process & docs for other changes to site
