@@ -6,7 +6,7 @@ The website is set up using the Hakyll static site generator, which is written i
 
 Since we have a mirror of the site set up on github pages, the `master` branch is reserved for the build static version of the website.  All of the website sources are on the `hakyll` branch, and this is where all changes should be made.  Whenever changes are pushed to GitHub, our CircleCI builder builds the website and, if the build is successful, deploys it.
 
-If you want to get a local copy of the website, here is the all-in-one list of commands to run; the only major dependency is the Haskell tool [https://www.haskellstack.org/](stack):
+If you want to get a local copy of the website, here is the all-in-one list of commands to run; the only major dependency is the Haskell tool [stack](https://www.haskellstack.org/):
 
 ```bash
 git clone https://github.com/UCSD-SUMS/UCSD-SUMS.github.io.git
