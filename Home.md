@@ -15,9 +15,14 @@ git checkout hakyll
 stack build
 stack exec site watch
 ```
+
 If you do not have the correct version of the Glasgow Haskell Compiler installed, the command `stack setup` will install it into a project-specific directory.
 
 If you make changes or add any event files, the site will be automatically rebuilt and your local webserver will serve an updated version of it.  However, if you change the website logic in `site.hs`, you must stop the site watch and re-run the `stack build` and `stack exec site watch` commands.
+
+## Windows
+
+These instructions are only known/tested to work on Linux systems.  https://ghc.haskell.org/trac/ghc/ticket/10762 appears to document an issue that affects windows builds, with a workaround mentioned in the issue.  In addition, dynamically recompiling the site whenever files change is known to not work.  In this case, it is best to run `stack exec site build` instead of `stack exec site watch`, which does not require you to kill the process before restarting it manually after file changes.
 
 # Basic editing/updating
 
