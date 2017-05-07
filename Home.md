@@ -2,7 +2,10 @@ This wiki contains some basic documentation on how to use or edit the website.
 
 # Technical Information
 
-The website is set up using the Hakyll static site generator, which is written in the Haskell programming language.  The `site.hs` file contains the code for our site.
+The website is set up using the Hakyll static site generator, which is written in the Haskell programming language.  The `site.hs` file contains the code for our site.  So, the steps involved in actually generating the site are:
+- The `site.hs` file has source code which uses the Hakyll library & EDSL to implement our own static site generator.  There are clauses in this file that specify (1) for every input file, how to create an output version of it and (2) for every ad-hoc-generated file, how to generate it from the other available information.
+- Running `stack build` will produce an executable `site` from `site.hs`, which is a compiled version of the static site generator.  This does not actually produce the site.
+- Running the `site` executable that was generated a second ago is what actually generates our site: following the instructions in `site.hs`, it reads in all of the input files that have been identified and writes out whatever output files need to be modified.
 
 Since we have a mirror of the site set up on github pages, the `master` branch is reserved for the build static version of the website.  All of the website sources are on the `hakyll` branch, and this is where all changes should be made.  Whenever changes are pushed to GitHub, our CircleCI builder builds the website and, if the build is successful, deploys it.
 
