@@ -25,7 +25,11 @@ If you make changes or add any event files, the site will be automatically rebui
 
 ## Windows
 
-These instructions are only known/tested to work on Linux systems.  https://ghc.haskell.org/trac/ghc/ticket/10762 appears to document an issue that affects windows builds, with a workaround mentioned in the issue: it has been reported that using the command `chcp 65001` before running site builds fixes this issue.  In addition, dynamically recompiling the site whenever files change is known to not work.  In this case, it is best to run `stack exec site build` instead of `stack exec site watch`, which does not require you to kill the process before restarting it manually after file changes.
+These instructions are only known/tested to work on Linux systems.  There are some known issues on Windows systems:
+
+- https://ghc.haskell.org/trac/ghc/ticket/10762 appears to document an issue that affects windows builds, with a workaround mentioned in the issue: it has been reported that using the command `chcp 65001` before running site builds fixes this.
+- Dynamically recompiling the site whenever files change is known to not work.  In this case, it is best to run `stack exec site build` instead of `stack exec site watch`, which does not require you to kill the process before restarting it manually after file changes.
+- It has been reported that Cygwin can suppress some error messages and cause other problems while building the site.  It is recommended that the site executable be run from inside `cmd.exe` instead.
 
 # Basic editing/updating
 
