@@ -2,6 +2,21 @@
 
 # FAQs
 
+## How do I register SUMS as a student organization?
+To do.
+
+## What kinds of events does SUMS do?
+To do.
+
+## How do I get an event funded?
+To do.
+
+## My funding was approved, how do I use it?
+To do.
+
+## How do I get A.S. to cover the upfront cost of food for an event?
+To do.
+
 ## How do I get reimbursed for out of pocket expenses?
 
 Reimbursements are mailed out as physical checks. After spending money on an event, you must
