@@ -2,11 +2,25 @@
 
 # FAQs
 
+## Why does SUMS exist?
+
 ## How do I register SUMS as a student organization?
 To do.
 
 ## What kinds of events does SUMS do?
-To do.
+- Talks (links to old talks here)
+  - Students
+  - Professors
+  - Counselors
+  - Other Departments
+  - Industry
+- Workshops (links to old workshops here)
+- Movie nights (links to old event pages)
+- Board game nights
+- Integration Bee
+- "Pi Your Math Professor"
+- Holidays parties/dinners
+
 
 ## How do I get an event funded?
 To do.
