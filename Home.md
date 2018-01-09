@@ -12,7 +12,7 @@ Since we have a mirror of the site set up on github pages, the `master` branch i
 If you want to get a local copy of the website, here is the all-in-one list of commands to run; the only major dependency is the Haskell tool [stack](https://www.haskellstack.org/):
 
 ```bash
-git clone https://github.com/UCSD-SUMS/UCSD-SUMS.github.io.git
+git clone https://github.com/UCSD-SUMS/web.git
 cd UCSD-SUMS.github.io
 git checkout hakyll
 stack build
